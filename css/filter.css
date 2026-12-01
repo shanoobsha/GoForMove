@@ -1,0 +1,24 @@
+
+  
+  #filter {
+    list-style-type: none;
+  }
+  #filter li {
+    display: inline-block; font-size: 15px; color: #bababa; line-height: 20px; transition: all 0.4s;
+  }
+  #filter li:hover {
+    color: #f7bc1a;
+    cursor: pointer; transition: all 0.4s;
+  }
+  #filter li.active {
+    background-color: #f7bc1a; border-radius: 40px; color: #fff; padding: 2px 12px; transition: all 0.4s;
+  }
+  
+  #portfolio {
+    list-style-type: none;
+    padding-left: 0;  transition: all 0.4s;
+  }
+  #portfolio li {
+    float: left;
+    margin: 20px; transition: all 0.4s;
+  }

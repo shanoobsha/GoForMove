@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 155.3 373.6" style="enable-background:new 0 0 155.3 373.6;" xml:space="preserve">
+<style type="text/css">
+	.st0{opacity:6.000000e-02;fill:url(#Ellipse_1171_2_);enable-background:new    ;}
+	.st1{opacity:6.000000e-02;fill:url(#Ellipse_1171_3_);enable-background:new    ;}
+	.st2{fill:#F5A623;}
+	.st3{fill:#FFFFFF;}
+</style>
+<linearGradient id="Ellipse_1171_2_" gradientUnits="userSpaceOnUse" x1="57.0395" y1="104.1797" x2="57.2965" y2="103.4637" gradientTransform="matrix(150 0 0 -150 -8493 15678.9287)">
+	<stop  offset="0" style="stop-color:#4A4A4A;stop-opacity:0"/>
+	<stop  offset="1" style="stop-color:#0F0F0F"/>
+</linearGradient>
+<circle id="Ellipse_1171" class="st0" cx="77.6" cy="92.9" r="75"/>
+<linearGradient id="Ellipse_1171_3_" gradientUnits="userSpaceOnUse" x1="57.0395" y1="102.8397" x2="57.2965" y2="102.1237" gradientTransform="matrix(150 0 0 -150 -8493 15678.9287)">
+	<stop  offset="0" style="stop-color:#4A4A4A;stop-opacity:0"/>
+	<stop  offset="1" style="stop-color:#0F0F0F"/>
+</linearGradient>
+<circle id="Ellipse_1171_1_" class="st1" cx="77.6" cy="293.9" r="75"/>
+<g id="Layer_1_1_" transform="translate(-8 -1)">
+	<path id="Path_9315" class="st2" d="M93.2,28l-5.5-11.1H73.2L67.6,28h-9.4v5.5H33.4v116.1h94V33.5h-24.9V28H93.2z M71.1,33.5
+		l5.5-11.1h7.6l5.5,11.1H97v16.6H63.8V33.5H71.1z M102.5,55.6v-5.5h8.3v82.9H50V50.1h8.3v5.5L102.5,55.6z M121.9,39.1v105.1H38.9
+		V39.1h19.4v5.5H44.5v94h71.9v-94h-13.8v-5.5H121.9z"/>
+	<rect id="Rectangle_1598" x="77.4" y="30.6" class="st2" width="6" height="6"/>
+	<rect id="Rectangle_1599" x="61.4" y="66.6" class="st2" width="38" height="5"/>
+	<rect id="Rectangle_1600" x="61.4" y="83.6" class="st2" width="38" height="5"/>
+	<rect id="Rectangle_1601" x="61.4" y="99.6" class="st2" width="38" height="6"/>
+	<rect id="Rectangle_1602" x="61.4" y="116.6" class="st2" width="38" height="5"/>
+</g>
+<g id="Layer_1_2_" transform="translate(-8 -1)">
+	<path id="Path_9315_1_" class="st3" d="M93.2,230l-5.5-11.1H73.2L67.6,230h-9.4v5.5H33.4v116.1h94V235.5h-24.9V230H93.2z
+		 M71.1,235.5l5.5-11.1h7.6l5.5,11.1H97v16.6H63.8v-16.6H71.1z M102.5,257.6v-5.5h8.3v82.9H50v-82.9h8.3v5.5L102.5,257.6z
+		 M121.9,241.1v105.1H38.9V241.1h19.4v5.5H44.5v94h71.9v-94h-13.8v-5.5H121.9z"/>
+	<rect id="Rectangle_1598_1_" x="77.4" y="232.6" class="st3" width="6" height="6"/>
+	<rect id="Rectangle_1599_1_" x="61.4" y="268.6" class="st3" width="38" height="5"/>
+	<rect id="Rectangle_1600_1_" x="61.4" y="285.6" class="st3" width="38" height="5"/>
+	<rect id="Rectangle_1601_1_" x="61.4" y="301.6" class="st3" width="38" height="6"/>
+	<rect id="Rectangle_1602_1_" x="61.4" y="318.6" class="st3" width="38" height="5"/>
+</g>
+</svg>

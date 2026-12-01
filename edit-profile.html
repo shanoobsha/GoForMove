@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title> Go 4 Move</title>
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0, maximum-scale=1.0">
+    <link href="sass/style.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+    <link href="css/aos.css" rel="stylesheet" type="text/css">
+    <link href="css/slick-theme.css" rel="stylesheet" type="text/css">
+    <link rel='stylesheet' href='css/animate.min.css'>
+    <link rel="icon" href="images/fav-icon.png" type="image/png" sizes="32x32">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <!--<div class="wrapper">
+        <div class="up"></div>
+        <div class="loading"></div>
+        <div class="down"></div>
+    </div> -->
+
+    <header class="inner-header">
+        <div class="hd-wid">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.svg" alt="logo">
+                </a>
+            </div>
+            <div class="hdRght">
+                <div class="menuD">
+                    <a href="#menu" id="nav-toggle" class="menu-link">
+                        <span></span>
+                    </a>
+                    <nav id="menu" class="menu">
+                        <ul class="level-01">
+                            <li><a title="About">About</a>
+                                <span class="has-subnav">▼</span>
+                                <ul class="dropdown" aria-label="submenu">
+                                    <li><a href="about.html" title=" About Us"> About Us</a></li>
+                                    <li><a href="our-story.html" title="Our Story">Our Story</a></li>
+                                    <li><a href="journey.html" title="Journey">Journey</a></li> 
+                                </ul>
+                            </li>
+                            <li class="mAc"><a href="#" title="My Account">My Account</a>
+                                <span class="has-subnav">▼</span>
+                                <ul class="dropdown" aria-label="submenu">
+                                    <li><a href="profile.html" title=" Profile"> Profile</a></li>
+                                    <li><a href="my-rides.html" title="my-rides">My Rides</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="contact.html" title="Contact Us">Contact Us </a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="btNs">
+                    <div class="lgN">
+                        <a href="sign-in.html">Log In</a>
+                    </div>
+                    <div class="sgUp">
+                        <a href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="top-tittle">
+        <div class="container">
+            <h4><a href="">USER </a> / <a href=""> My ACCOUNT</a> / <a href="">EDIT PROFILE</a></h4>
+            <h3><span><img src="images/images-inner/user.png" alt=""></span> Edit profile</h3>
+        </div>
+
+    </section>
+
+    <section class="edit-profile acnt-user">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="user-upload bx-user">
+                        <div class="user-upload-image">
+                            <img src="images/images-inner/user1.png" alt="">
+                        </div>
+                        <div class="upload-btn">
+                            <div class="upload-btn-wrapper">
+                                <button class="btn">Upload a file</button>
+                                <input type="file" name="myfile" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="form-edit">
+                        <div class="lgBx">
+                            <div class="ttl">Edit Profile</div>
+                            <ul class="spLst">
+                                <li class="hf lts">
+                                    <label>Fist Name</label>
+                                    <input type="text" placeholder="Fist Name">
+                                </li>
+                                <li class="hf rts">
+                                    <label>Last Name</label>
+                                    <input type="text" placeholder="Last Name">
+                                </li>
+                                <li class="hf lts">
+                                    <label>E-mail adress</label>
+                                    <input type="text" placeholder="Enter your email">
+                                </li>
+                                <li class="hf rts">
+                                    <label>Q-ID</label>
+                                    <input type="text" placeholder="Enter your Qatar ID">
+                                </li>
+                                <li class="hf lts">
+                                    <label>Date of Birth</label>
+                                    <input type="text" placeholder="MM/DD/YYYY">
+                                </li>
+                                <li class="hf rts">
+                                    <label>Country</label>
+                                    <input type="text" id="country_selector" placeholder="Country">
+                                </li>
+                                <li class="flS">
+                                    <div class="fBxs">
+                                        <div class="flct">
+                                            <label>Building Number</label>
+                                            <input type="text" placeholder="Building Number">
+                                        </div>
+                                        <div class="hfct frt">
+                                            <label>Zone</label>
+                                            <input type="text" placeholder="Zone">
+                                        </div>
+                                        <div class="hfct scd">
+                                            <label>Street</label>
+                                            <input type="text" placeholder="Street">
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="hf lts">
+                                    <label>License Expiry Date </label>
+                                    <input type="text" placeholder="MM/DD/YYYY">
+                                </li>
+                                <li class="hf rts">
+                                    <label>Referral Code <span>( optional )</span> </label>
+                                    <input type="text" placeholder="Enter Your Referral Code">
+                                </li>
+                                <li class="flS">
+                                    <button><span>SAVE CHANGES</span> </button>
+
+                                    <button class="clear">CANCEL</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+    <script type="text/javascript" src="js/index.js"></script>
+
+    <script type="text/javascript" src="js/fresco.js"></script>
+    <script>
+        $(".modal-trigger").click(function(e) {
+            e.preventDefault();
+            dataModal = $(this).attr("data-modal");
+            $("#" + dataModal).css({
+                "display": "block"
+            });
+            // $("body").css({"overflow-y": "hidden"}); //Prevent double scrollbar.
+        });
+
+        $(".close-modal, .modal-sandbox").click(function() {
+            $(".modal").css({
+                "display": "none"
+            });
+            // $("body").css({"overflow-y": "auto"}); //Prevent double scrollbar.
+        });
+    </script>
+    <script src="js/slick.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        $(document).on('ready', function() {
+            $(".hrt-center-1").slick({
+                autoplay: true,
+                speed: 1300,
+                lazyLoad: 'progressive',
+                arrows: true,
+                dots: false
+            }).slickAnimation();
+
+            $(".hrt-slider-2").slick({
+                autoplay: true,
+                speed: 1300,
+                lazyLoad: 'progressive',
+                arrows: true,
+                dots: false,
+                slidesToShow: 2,
+                margin: 20,
+                slidesToScroll: 1,
+                responsive: [{
+                    breakpoint: 767,
+                    settings: {
+                        slidesToShow: 1,
+                    }
+                }, {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }]
+            }).slickAnimation();
+
+            $(".hrt-slider-3").slick({
+                autoplay: true,
+                speed: 1300,
+                lazyLoad: 'progressive',
+                arrows: true,
+                dots: false,
+                slidesToShow: 5,
+                margin: 20,
+                slidesToScroll: 1,
+                responsive: [{
+                    breakpoint: 767,
+                    settings: {
+                        slidesToShow: 1,
+                    }
+                }, {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }]
+            }).slickAnimation();
+
+            $(".hrt-slider-4").slick({
+                autoplay: true,
+                speed: 1300,
+                lazyLoad: 'progressive',
+                arrows: false,
+                dots: false,
+                slidesToShow: 5,
+                margin: 20,
+                slidesToScroll: 1,
+                responsive: [{
+                    breakpoint: 767,
+                    settings: {
+                        slidesToShow: 3,
+                    }
+                }, {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1
+                    }
+                }]
+            }).slickAnimation();
+
+        });
+    </script>
+    <script src='js/slick-animation.min.js'></script>
+
+    <script type="text/javascript" src="js/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out-sine'
+        });
+    </script>
+
+</body>
+
+</html>

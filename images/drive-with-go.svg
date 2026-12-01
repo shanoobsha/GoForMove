@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="457.623" height="344.234" viewBox="0 0 457.623 344.234">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#efc913" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#efc913" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1.04" y1="0.526" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffe25a"/>
+      <stop offset="1" stop-color="#f3df7e" stop-opacity="0.722"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <path id="Path_295" data-name="Path 295" d="M378.326,177.444c-12.009-24.78-17.191-26.931-25.178-27.3s-26.853-2.756-47.857.611c0,0-58.62-1.023-103.963,26.44-47.352,28.679-70.386,53.877-73.614,66.935s-14.226,47.082-19.445,66.588-8.783,36.69-2.125,52.483c4.027,9.55,8.308,12.42,13.814,12.377a39.9,39.9,0,0,1-2.225-4.684c-5.464-13.542-4.8-32.936,1.435-34.229s9.978,11.721,13.746,25.876a56.715,56.715,0,0,0,3.026,9.1c9.329-3.518,24.285-11.407,44.15-19.571a128.493,128.493,0,0,1-.125-37.513c2.94-19.449,15.371-23.745,20.793-11.911,4.47,9.759,6.137,31.589,6.585,38.948,7.988-2.743,14.651-4.578,18.762-4.808,0,0,68.009-15.355,118.13-16.59s75.167-2.424,75.167-2.424S390.336,202.224,378.326,177.444Z" transform="translate(-102.51 -148.974)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_310" data-name="Path 310" d="M117.8,243.868a26.292,26.292,0,0,1,5.261,1.611,13.575,13.575,0,0,1,3.767,2.736l5.688-7.539s-8.354-3.492-9.93-5.63l-1.575-2.136Z" transform="translate(-117.803 -232.91)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Path_318" data-name="Path 318" d="M129.333,271.168s-.665,5.9-1.457,6.733-21.524-16.6-22.781-18.189-.387-7.5-.027-9.334-.272-2.834-2.271-1.567-1.462,6.529-1.462,6.529-6.125-1.472-7.346-1.645-2.327,1.349-2.094,2.561,1.784,1.3,1.784,1.3a9.173,9.173,0,0,0,.333,5.268c1.069,2.206,2.32,3.595,4.566,4.149a38.54,38.54,0,0,0,7.114.433s10.6,10.088,13.735,13.866,9.553,8.9,12.778,8,6.31-17.021,6.31-17.021Z" transform="translate(-91.863 -248.243)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Path_324" data-name="Path 324" d="M103.226,235.161s.7,1.724,1.857,4.741,7.411,9.39,10.467,9.75,6.712-10.733,7.294-13.017c.194-.76.386-1.968.386-1.968s3.84-1.8,2.948-3.989-2.689-3.2-3.543-2.523-1,3.5-2.306,3.538-1.968-.387-3.092-1.882S104.44,231.432,103.226,235.161Z" transform="translate(-103.226 -227.949)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f7bc1a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#efc913" stop-opacity="0.239"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_3433" data-name="Group 3433" transform="translate(0)">
+    <g id="Background_Simple" data-name="Background Simple" transform="translate(0 0)" opacity="0.22">
+      <g id="Group_3233" data-name="Group 3233" opacity="0.08">
+        <g id="Group_3231" data-name="Group 3231" opacity="0.26">
+          <path id="Path_265" data-name="Path 265" d="M418.7,389.561s34.942-9.116,62.29-54.695c30.652-51.087,17.51-140.242-23.327-183.554-37.866-40.161-121.725-47.23-170.381-27.624C241.3,142.218,206,186.739,177.893,192.816s-63.049-3.8-101.03,37.981S47.237,366.772,90.536,397.917,197.644,392.6,253.1,367.531,317.665,397.156,418.7,389.561Z" transform="translate(-52.663 -113.18)" fill="url(#linear-gradient)"/>
+        </g>
+        <g id="Group_3232" data-name="Group 3232">
+          <path id="Path_266" data-name="Path 266" d="M418.7,389.561s34.942-9.116,62.29-54.695c30.652-51.087,17.51-140.242-23.327-183.554-37.866-40.161-121.725-47.23-170.38-27.624C241.3,142.218,206,186.739,177.893,192.816s-63.049-3.8-101.03,37.981S47.237,366.772,90.536,397.917,197.644,392.6,253.1,367.531,317.665,397.156,418.7,389.561Z" transform="translate(-52.663 -113.18)" fill="url(#linear-gradient-2)"/>
+        </g>
+      </g>
+    </g>
+    <g id="Character" transform="translate(43.585 40.785)">
+      <g id="Group_3276" data-name="Group 3276">
+        <g id="Group_3243" data-name="Group 3243" transform="translate(20.899 137.038)">
+          <g id="Group_3237" data-name="Group 3237">
+            <path id="Path_267" data-name="Path 267" d="M399.232,275.762l.007-.074c-9.3-3.084-23.566-2.044-25.685-.775a20.879,20.879,0,0,0-5.751,5.648c-4.51,6.044-8.329,14.494-10.576,23.583l-101.13,9.4c-3.718-8.044-9.337-15.258-14.975-19.607a16.218,16.218,0,0,0-5.474-3.017A8.457,8.457,0,0,0,233,291c-3.671-10.622-8.865-20.877-15.354-21.526-13.711-1.372-37.535,3.205-44.045,16.473s-8.545,46.373-8.545,46.373l-4.582,4.563A53.079,53.079,0,0,0,146.9,320.078a16.217,16.217,0,0,0-5.474-3.017c-1.135-.312-5.673.389-10.474,1.947-.189-.178-.376-.357-.578-.528-4.519-3.823-13.9-5.909-19.118,3.824s1.044,28.153,4.172,32.325a20.834,20.834,0,0,0,5.6,5.385c3.684,9.134,10.208,20.741,20.379,21.279a24.163,24.163,0,0,0,18.717-7.365c6.57-6.873,7.278-16.441,4.8-25.834l1.057-1.55s2.362,3.36,11.447,2a13.367,13.367,0,0,0,7.135-2.963c4.25,10.818,11.091,21.621,21.976,23.27a32.877,32.877,0,0,0,26.327-7.5,28.958,28.958,0,0,0,5.414-6.207,24.106,24.106,0,0,0,16.065-7.36,22.481,22.481,0,0,0,6.084-14.872l13.458-1.567a58.932,58.932,0,0,0,26.909,5.035,38.217,38.217,0,0,0,23.682-10.272l30.663-2.618c.521,11.886,4.787,22.782,14.8,28.795a30.965,30.965,0,0,0,25.749,2.747c14.143-4.746,17.5-25.752,18.4-38.522C415.54,296.084,409.007,278.7,399.232,275.762Z" transform="translate(-109.255 -269.24)" fill="#3a3427" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            <g id="Group_3234" data-name="Group 3234" transform="translate(98.377 64.389)">
+              <path id="Path_268" data-name="Path 268" d="M199.977,350.942a12.9,12.9,0,0,1-4.385,3.57" transform="translate(-195.592 -322.236)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_269" data-name="Path 269" d="M204.74,327.24s1.359,14.787-3.69,24.212" transform="translate(-194.831 -325.541)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_270" data-name="Path 270" d="M208.884,341.6c-1.3,5.7-3.859,11.222-8.82,13.645" transform="translate(-194.968 -323.538)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_271" data-name="Path 271" d="M214.446,326.246s2.265,24.631-9.909,30.577" transform="translate(-194.345 -325.68)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_272" data-name="Path 272" d="M218.919,325.749s2.264,24.631-9.91,30.577" transform="translate(-193.721 -325.749)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            </g>
+            <g id="Group_3235" data-name="Group 3235" transform="translate(272.518 49.027)">
+              <path id="Path_273" data-name="Path 273" d="M353.2,340.9a15.738,15.738,0,0,1-4.782,4.048" transform="translate(-348.422 -308.275)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_274" data-name="Path 274" d="M361.512,313.91s-.73,16.853-6.978,27.57" transform="translate(-347.57 -312.038)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_275" data-name="Path 275" d="M363.381,330.29c-2.06,6.485-5.334,12.769-10.519,15.509" transform="translate(-347.803 -309.754)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_276" data-name="Path 276" d="M371.244,312.815s-1.217,28.073-13.942,34.8" transform="translate(-347.184 -312.191)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_277" data-name="Path 277" d="M375.684,312.267s-1.217,28.074-13.942,34.8" transform="translate(-346.565 -312.267)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            </g>
+            <g id="Group_3236" data-name="Group 3236" transform="translate(31.687 80.699)">
+              <path id="Path_278" data-name="Path 278" d="M140.8,364.308A12.339,12.339,0,0,1,137.064,368" transform="translate(-137.064 -336.682)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_279" data-name="Path 279" d="M141.977,343.281s3.217,12.483-.4,21.3" transform="translate(-136.435 -339.614)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_280" data-name="Path 280" d="M147.975,355.09c-.506,5.072-2.248,10.181-6.689,12.975" transform="translate(-136.475 -337.968)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_281" data-name="Path 281" d="M151.05,341.135s5.357,20.795-5.542,27.654" transform="translate(-135.887 -339.914)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+              <path id="Path_282" data-name="Path 282" d="M155.272,340.063s5.358,20.795-5.542,27.653" transform="translate(-135.298 -340.063)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            </g>
+          </g>
+          <g id="Group_3242" data-name="Group 3242" transform="translate(6.432 31.023)">
+            <g id="Group_3239" data-name="Group 3239" transform="translate(65.849)">
+              <path id="Path_283" data-name="Path 283" d="M191.342,323.085c2.708,15.515,1.019,28.77-3.776,29.608s-10.875-11.062-13.584-26.577-1.018-28.77,3.776-29.608S188.633,307.57,191.342,323.085Z" transform="translate(-172.69 -296.467)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+              <g id="Group_3238" data-name="Group 3238" transform="translate(4.578 6.805)">
+                <path id="Path_284" data-name="Path 284" d="M187.7,321.39c.755,5.948.052,10.935-1.57,11.142s-3.548-4.448-4.3-10.4-.052-10.935,1.57-11.141S186.944,315.443,187.7,321.39Z" transform="translate(-176.037 -301.247)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+                <path id="Path_285" data-name="Path 285" d="M176.913,308.368a38.221,38.221,0,0,1,.94-5.928" transform="translate(-176.679 -302.439)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+                <path id="Path_286" data-name="Path 286" d="M184.5,345.182a75.4,75.4,0,0,1-6.7-19.972,72.205,72.205,0,0,1-1.044-14.87" transform="translate(-176.708 -301.337)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+              </g>
+            </g>
+            <g id="Group_3241" data-name="Group 3241" transform="translate(0 30.601)">
+              <ellipse id="Ellipse_30" data-name="Ellipse 30" cx="6.474" cy="20.954" rx="6.474" ry="20.954" transform="translate(0 3.458) rotate(-15.488)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+              <g id="Group_3240" data-name="Group 3240" transform="translate(7.383 6.996)">
+                <path id="Path_287" data-name="Path 287" d="M130.388,342.3c1.081,4.236,1.021,7.91-.135,8.205s-2.968-2.9-4.05-7.138-1.021-7.91.134-8.205S129.306,338.068,130.388,342.3Z" transform="translate(-120.814 -328.669)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+                <path id="Path_288" data-name="Path 288" d="M121.4,333.838a28.03,28.03,0,0,1,.147-4.376" transform="translate(-121.379 -329.462)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+                <path id="Path_289" data-name="Path 289" d="M130.262,359.791a55.041,55.041,0,0,1-6.648-13.852,52.709,52.709,0,0,1-2.093-10.669" transform="translate(-121.359 -328.652)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g id="Group_3248" data-name="Group 3248" transform="translate(13.214)">
+          <g id="Group_3246" data-name="Group 3246">
+            <path id="Path_290" data-name="Path 290" d="M378.326,177.444c-12.009-24.78-17.191-26.931-25.178-27.3s-26.853-2.756-47.857.611c0,0-58.62-1.023-103.963,26.44-47.352,28.679-70.386,53.877-73.614,66.935s-14.226,47.082-19.445,66.588-8.783,36.69-2.125,52.483c4.027,9.55,8.308,12.42,13.814,12.377a39.9,39.9,0,0,1-2.225-4.684c-5.464-13.542-4.8-32.936,1.435-34.229s9.978,11.721,13.746,25.876a56.715,56.715,0,0,0,3.026,9.1c9.329-3.518,24.285-11.407,44.15-19.571a128.493,128.493,0,0,1-.125-37.513c2.94-19.449,15.371-23.745,20.793-11.911,4.47,9.759,6.137,31.589,6.585,38.948,7.988-2.743,14.651-4.578,18.762-4.808,0,0,68.009-15.355,118.13-16.59s75.167-2.424,75.167-2.424S390.336,202.224,378.326,177.444Z" transform="translate(-102.51 -148.974)" fill="#9e9e9e"/>
+            <g id="Group_3245" data-name="Group 3245" clip-path="url(#clip-path)">
+              <path id="Path_291" data-name="Path 291" d="M205.8,278.94s-6.893,9.43-15.275,11.451c2.963,10.87,4.177,26.961,4.549,33.074,7.119-2.444,13.174-4.16,17.321-4.669.6-3.556.97-5.82.97-5.82Z" transform="translate(-90.238 -130.85)" fill="#efc913"/>
+              <path id="Path_292" data-name="Path 292" d="M130.491,344.923c3.163.314,5.276,1.68,11.712.071,11.346-2.836,3.2-24.82,22.112-33.8a31.823,31.823,0,0,1,11.756-3.309,117.762,117.762,0,0,1,1.177-12.019,35.126,35.126,0,0,1,3.47-11.242c-5.158-1.592-6.091-3.1-14.895,1.082-18.908,8.982-16.072,32.145-27.417,34.982-9.042,2.259-9.541-1.361-16.421.329,3.218,4.537,5.709,13.431,8.212,22.831C130.3,344.223,130.394,344.57,130.491,344.923Z" transform="translate(-99.795 -130.285)" fill="#efc913" opacity="0.2"/>
+              <g id="Group_3244" data-name="Group 3244" transform="translate(1.796 195.158)" style="mix-blend-mode: multiply;isolation: isolate">
+                <path id="Path_293" data-name="Path 293" d="M114.38,320.248c-5.3,3.652-8.456,9.093-10.293,13.73a44.066,44.066,0,0,0,1.837,5.334c4.027,9.55,8.308,12.42,13.814,12.377A39.91,39.91,0,0,1,117.512,347C114.04,338.4,113.045,327.433,114.38,320.248Z" transform="translate(-104.087 -320.248)" fill="#c6ff00" opacity="0.2"/>
+              </g>
+              <path id="Path_294" data-name="Path 294" d="M338.458,150.012c-.618-.028-1.322-.072-2.066-.122-83.1,21.265-116.9,121.42-128.542,169.683.626,4.8,1.3,9.511,2.046,14.089,1.416-.271.433,3.05,1.518,2.99,0,0,68.009-15.355,118.13-16.59s75.166-2.424,75.166-2.424S375.646,202.1,363.636,177.317,346.446,150.386,338.458,150.012Z" transform="translate(-87.821 -148.846)" fill="#efc913" opacity="0.2" style="mix-blend-mode: multiply;isolation: isolate"/>
+            </g>
+            <path id="Path_296" data-name="Path 296" d="M378.326,177.444c-12.009-24.78-17.191-26.931-25.178-27.3s-26.853-2.756-47.857.611c0,0-58.62-1.023-103.963,26.44-47.352,28.679-70.386,53.877-73.614,66.935s-14.226,47.082-19.445,66.588-8.783,36.69-2.125,52.483c4.027,9.55,8.308,12.42,13.814,12.377a39.9,39.9,0,0,1-2.225-4.684c-5.464-13.542-4.8-32.936,1.435-34.229s9.978,11.721,13.746,25.876a56.715,56.715,0,0,0,3.026,9.1c9.329-3.518,24.285-11.407,44.15-19.571a128.493,128.493,0,0,1-.125-37.513c2.94-19.449,15.371-23.745,20.793-11.911,4.47,9.759,6.137,31.589,6.585,38.948,7.988-2.743,14.651-4.578,18.762-4.808,0,0,68.009-15.355,118.13-16.59s75.167-2.424,75.167-2.424S390.336,202.224,378.326,177.444Z" transform="translate(-102.51 -148.974)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Group_3247" data-name="Group 3247" transform="translate(27.076 130.245)">
+            <path id="Path_297" data-name="Path 297" d="M126.273,286.611a5.329,5.329,0,0,0,5.744.718c3.589-1.436,3.948-6.821,3.948-6.821l5.385-.359,1.077-16.871-11.846,4.666S127.35,284.458,126.273,286.611Z" transform="translate(-126.273 -263.279)" fill="#efc913" opacity="0.2"/>
+          </g>
+        </g>
+        <path id="Path_298" data-name="Path 298" d="M113.8,327.067a59.933,59.933,0,0,0-9.6,6.389,44.262,44.262,0,0,0,1.709,4.905c4.027,9.55,8.308,12.42,13.814,12.377a39.9,39.9,0,0,1-2.225-4.684A55.39,55.39,0,0,1,113.8,327.067Z" transform="translate(-89.061 -124.139)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+        <g id="Group_3249" data-name="Group 3249" transform="translate(41.183 166.453)">
+          <path id="Path_299" data-name="Path 299" d="M128.767,322.117a1.709,1.709,0,0,1-.817-3.211c.275-.149,22.446-13.892,40.816-23.649a1.708,1.708,0,1,1,1.6,3.017c-18.357,9.753-40.513,23.486-40.789,23.637A1.7,1.7,0,0,1,128.767,322.117Z" transform="translate(-127.056 -295.056)" fill="#263238" stroke="#263238" stroke-miterlimit="10" stroke-width="1"/>
+        </g>
+        <g id="Group_3252" data-name="Group 3252" transform="translate(71.084 18.156)">
+          <g id="Group_3250" data-name="Group 3250" transform="translate(0 31.675)">
+            <path id="Path_300" data-name="Path 300" d="M154.093,222.174l-.783,19.563c-.165,2.671,1.382,3.956,3.389,2.812l31.5-20.508a8.319,8.319,0,0,0,3.556-7.241l-.2-21.825c-.221-1.98-1.568-2.787-3.223-1.93-5.918,3.061-17.359,13.433-31.04,23.084A8.626,8.626,0,0,0,154.093,222.174Z" transform="translate(-153.298 -192.706)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <line id="Line_29" data-name="Line 29" x2="15.387" y2="3.757" transform="translate(22.088 23.954)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <line id="Line_30" data-name="Line 30" y1="20.993" x2="9.508" transform="translate(1.022 30.942)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="Path_301" data-name="Path 301" d="M154.155,221.362l13.976,1.748c1.443.214,3.247-.984,4.606-3.06l18.235-26.1" transform="translate(-153.179 -192.532)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Group_3251" data-name="Group 3251" transform="translate(78.958)">
+            <path id="Path_302" data-name="Path 302" d="M222.611,189.706l3.237,48.936a10.417,10.417,0,0,0,11.589,9.739l108.841-14.122a10.417,10.417,0,0,0,8.834-13.181L341.38,172.491a10.411,10.411,0,0,0-10.784-7.556c-17.641,1.292-59.945,5.091-99.878,13.992A10.411,10.411,0,0,0,222.611,189.706Z" transform="translate(-222.593 -164.907)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <line id="Line_31" data-name="Line 31" x2="49.694" y2="23.541" transform="translate(80.918 39.981)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <line id="Line_32" data-name="Line 32" y1="37.556" x2="41.959" transform="translate(7.385 43.823)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="Path_303" data-name="Path 303" d="M222.926,187.781l60.228,24.767a12.609,12.609,0,0,0,13.507-2.563l42.922-40.54" transform="translate(-222.547 -164.274)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_3256" data-name="Group 3256" transform="translate(199.419 57.61)">
+          <g id="Group_3254" data-name="Group 3254" transform="translate(51.875 0)">
+            <ellipse id="Ellipse_31" data-name="Ellipse 31" cx="18.529" cy="18.209" rx="18.529" ry="18.209" transform="translate(0 0.915) rotate(-1.414)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            <g id="Group_3253" data-name="Group 3253" transform="translate(7.338 2.326)">
+              <path id="Path_304" data-name="Path 304" d="M327.506,226.63h-.056a2.279,2.279,0,0,1-1.846-.942l-7.279-10.046a2.279,2.279,0,0,1,3.692-2.674l5.432,7.5,12.987-17.947a2.279,2.279,0,1,1,3.692,2.672l-14.832,20.5A2.283,2.283,0,0,1,327.506,226.63Z" transform="translate(-317.893 -201.575)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            </g>
+          </g>
+          <g id="Group_3255" data-name="Group 3255" transform="translate(0 69.56)">
+            <path id="Path_305" data-name="Path 305" d="M265.927,267.509s38.753-7.431,65.3-6.9l1.593,6.371s-55.741,2.655-66.358,7.964Z" transform="translate(-265.927 -260.58)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            <path id="Path_306" data-name="Path 306" d="M266.393,274.159l1.126,6.381a2.76,2.76,0,0,0,3.111,2.257c9.722-1.4,43.839-6.076,61.5-5.649a2.771,2.771,0,0,0,2.747-3.524l-2.122-7.428" transform="translate(-265.862 -259.797)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_3270" data-name="Group 3270" transform="translate(0 73.471)">
+          <path id="Path_307" data-name="Path 307" d="M145.249,269.991l-.213-26.321,1.3-27.064a1.283,1.283,0,0,0-2.2-.959c-4.894,5.011-13.283,12.6-15.769,18.82-3.22,8.058-7.035,47.717-7.035,47.717Z" transform="translate(-86.672 -213.201)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+          <rect id="Rectangle_53" data-name="Rectangle 53" width="10.862" height="26.714" rx="3.092" transform="translate(20.894 51.501)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+          <g id="Group_3259" data-name="Group 3259" transform="translate(30.639 22.17)">
+            <g id="Group_3258" data-name="Group 3258">
+              <path id="Path_308" data-name="Path 308" d="M117.8,243.868a26.292,26.292,0,0,1,5.261,1.611,13.575,13.575,0,0,1,3.767,2.736l5.688-7.539s-8.354-3.492-9.93-5.63l-1.575-2.136Z" transform="translate(-117.803 -232.91)" fill="#fff"/>
+              <g id="Group_3257" data-name="Group 3257" clip-path="url(#clip-path-2)">
+                <path id="Path_309" data-name="Path 309" d="M122.59,235.03c-.956-1.294-1.327-1.8-1.476-2l-.173.112L117.8,243.852s.6.113,1.455.328l8.147-5.91C125.346,237.206,123.293,235.984,122.59,235.03Z" transform="translate(-117.803 -232.893)" fill="#efc913" opacity="0.5" style="mix-blend-mode: multiply;isolation: isolate"/>
+              </g>
+              <path id="Path_311" data-name="Path 311" d="M117.8,243.868a26.292,26.292,0,0,1,5.261,1.611,13.575,13.575,0,0,1,3.767,2.736l5.688-7.539s-8.354-3.492-9.93-5.63l-1.575-2.136Z" transform="translate(-117.803 -232.91)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            </g>
+            <path id="Path_312" data-name="Path 312" d="M129.21,236.92l-6.961,8.875.945,3.023L133.8,237.8Z" transform="translate(-117.183 -232.351)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Group_3260" data-name="Group 3260">
+            <path id="Path_313" data-name="Path 313" d="M121.054,215.118c-4.7-3.656-16.964-1.321-19.376,7.315-1.47,5.262-.652,13.3-.652,13.3L115,232.765c.333.522.7,1.08,1.114,1.714,2.261,3.425,7.208,1.128,8.487.008.7-.613.652-2.381.466-3.857l.556-.117S125.754,218.774,121.054,215.118Z" transform="translate(-89.535 -213.453)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            <path id="Path_314" data-name="Path 314" d="M117.169,229.517a44.585,44.585,0,0,0-18.233,1.755c-9.063,3.053-10.521,5.7-4,5.538S117.169,229.517,117.169,229.517Z" transform="translate(-90.914 -211.251)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            <ellipse id="Ellipse_32" data-name="Ellipse 32" cx="1.923" cy="2.635" rx="1.923" ry="2.635" transform="translate(13.126 9.684)" fill="#efc913"/>
+          </g>
+          <path id="Path_315" data-name="Path 315" d="M144.633,240.375s-12.48-3.173-16.325-.251-4.814,7.734-3.581,13.579,4.222,21.219,4.222,21.219l15.9-8.226Z" transform="translate(-86.269 -209.906)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+          <g id="Group_3264" data-name="Group 3264" transform="translate(1.081 39.641)">
+            <g id="Group_3262" data-name="Group 3262">
+              <path id="Path_316" data-name="Path 316" d="M129.333,271.168s-.665,5.9-1.457,6.733-21.524-16.6-22.781-18.189-.387-7.5-.027-9.334-.272-2.834-2.271-1.567-1.462,6.529-1.462,6.529-6.125-1.472-7.346-1.645-2.327,1.349-2.094,2.561,1.784,1.3,1.784,1.3a9.173,9.173,0,0,0,.333,5.268c1.069,2.206,2.32,3.595,4.566,4.149a38.54,38.54,0,0,0,7.114.433s10.6,10.088,13.735,13.866,9.553,8.9,12.778,8,6.31-17.021,6.31-17.021Z" transform="translate(-91.863 -248.243)" fill="#fff"/>
+              <g id="Group_3261" data-name="Group 3261" clip-path="url(#clip-path-3)">
+                <path id="Path_317" data-name="Path 317" d="M124.516,275.1l6.061,2.02a5.38,5.38,0,0,1-3.712,5.938c-2.677.892-7.486-2.143-10.908-4.712.033.04.078.088.109.126,3.137,3.778,9.553,8.9,12.778,8s6.31-17.021,6.31-17.021l-9.18-1.089S125.307,274.263,124.516,275.1Z" transform="translate(-88.503 -245.437)" fill="#efc913" opacity="0.5" style="mix-blend-mode: multiply;isolation: isolate"/>
+              </g>
+              <path id="Path_319" data-name="Path 319" d="M129.333,271.168s-.665,5.9-1.457,6.733-21.524-16.6-22.781-18.189-.387-7.5-.027-9.334-.272-2.834-2.271-1.567-1.462,6.529-1.462,6.529-6.125-1.472-7.346-1.645-2.327,1.349-2.094,2.561,1.784,1.3,1.784,1.3a9.173,9.173,0,0,0,.333,5.268c1.069,2.206,2.32,3.595,4.566,4.149a38.54,38.54,0,0,0,7.114.433s10.6,10.088,13.735,13.866,9.553,8.9,12.778,8,6.31-17.021,6.31-17.021Z" transform="translate(-91.863 -248.243)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            </g>
+            <g id="Group_3263" data-name="Group 3263" transform="translate(13.827 14.624)">
+              <path id="Path_320" data-name="Path 320" d="M106.915,261.077,104,265.618l1.493,1.014,2.991-4.273Z" transform="translate(-103.998 -261.077)" fill="#263238" stroke="#263238" stroke-miterlimit="10" stroke-width="1"/>
+              <circle id="Ellipse_33" data-name="Ellipse 33" cx="1.139" cy="1.139" r="1.139" transform="translate(0.781 1.994)" fill="#fff" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            </g>
+          </g>
+          <g id="Group_3268" data-name="Group 3268" transform="translate(14.029 16.517)">
+            <g id="Group_3267" data-name="Group 3267">
+              <path id="Path_321" data-name="Path 321" d="M103.226,235.161s.7,1.724,1.857,4.741,7.411,9.39,10.467,9.75,6.712-10.733,7.294-13.017c.194-.76.386-1.968.386-1.968s3.84-1.8,2.948-3.989-2.689-3.2-3.543-2.523-1,3.5-2.306,3.538-1.968-.387-3.092-1.882S104.44,231.432,103.226,235.161Z" transform="translate(-103.226 -227.949)" fill="#fff"/>
+              <g id="Group_3266" data-name="Group 3266" clip-path="url(#clip-path-4)">
+                <path id="Path_322" data-name="Path 322" d="M117.237,229.63c-1.125-1.495-12.8,1.621-14.011,5.35,0,0,.243.6.67,1.692a50.389,50.389,0,0,1,14.352-5.89A8.052,8.052,0,0,1,117.237,229.63Z" transform="translate(-103.226 -227.767)" fill="#efc913" opacity="0.5"/>
+                <g id="Group_3265" data-name="Group 3265" transform="translate(18.319 0.002)" style="mix-blend-mode: multiply;isolation: isolate">
+                  <path id="Path_323" data-name="Path 323" d="M123.786,230.369c-.93-1.962-2.582-2.854-3.392-2.214a6.7,6.7,0,0,0-1.09,2.273A23.392,23.392,0,0,1,123.786,230.369Z" transform="translate(-119.303 -227.95)" fill="#efc913" opacity="0.5"/>
+                </g>
+              </g>
+              <path id="Path_325" data-name="Path 325" d="M103.226,235.161s.7,1.724,1.857,4.741,7.411,9.39,10.467,9.75,6.712-10.733,7.294-13.017c.194-.76.386-1.968.386-1.968s3.84-1.8,2.948-3.989-2.689-3.2-3.543-2.523-1,3.5-2.306,3.538-1.968-.387-3.092-1.882S104.44,231.432,103.226,235.161Z" transform="translate(-103.226 -227.949)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            </g>
+            <path id="Path_326" data-name="Path 326" d="M107,235.158c.2.7.141,1.332-.139,1.414s-.671-.42-.874-1.12-.14-1.332.139-1.414S106.8,234.458,107,235.158Z" transform="translate(-102.858 -227.101)" fill="#263238" stroke="#263238" stroke-miterlimit="10" stroke-width="1"/>
+            <path id="Path_327" data-name="Path 327" d="M105.028,233.309c1.593-.455,2.226.749,2.476,1.853l.293,1.313,1,5.067,1.505-.64" transform="translate(-102.975 -227.215)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            <path id="Path_328" data-name="Path 328" d="M110.7,233.774a3.284,3.284,0,0,1,2.77-1.055" transform="translate(-102.184 -227.285)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            <path id="Path_329" data-name="Path 329" d="M112.18,230.866a3.372,3.372,0,0,0-2.638,2.638" transform="translate(-102.345 -227.542)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            <path id="Path_330" data-name="Path 330" d="M110.815,241.77s3.3-.659,3.561-3.033" transform="translate(-102.168 -226.444)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+          </g>
+          <g id="Group_3269" data-name="Group 3269" transform="translate(34.039 29.061)">
+            <path id="Path_331" data-name="Path 331" d="M137.472,281.009l-16.685-4.657s1.47-28.487,4.046-33.3c4.01-7.489,13.212-4.112,14.938,5.29C141.4,257.193,137.472,281.009,137.472,281.009Z" transform="translate(-120.787 -238.957)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="Path_332" data-name="Path 332" d="M121.136,268.966s9.169,2.1,14.669,3.929" transform="translate(-120.738 -234.772)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+          </g>
+          <path id="Path_333" data-name="Path 333" d="M133.806,238.184s5.423.417,8.969,3.336" transform="translate(-84.932 -210.004)" fill="none" stroke="#efc913" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+        </g>
+        <g id="Group_3272" data-name="Group 3272" transform="translate(116.209 157.239)">
+          <path id="Path_334" data-name="Path 334" d="M221.1,304.241s-24.294,8.578-26.516,10.911-2,11.448,3.241,15.878,42.6-5.611,69.317-8.548,85.306-7.233,109.213-8.393,34.813,1.992,36.909-5.469,1.9-15.434-2.7-17.03S323,276.652,221.1,304.241Z" transform="translate(-192.852 -286.969)" fill="#263238" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+          <g id="Group_3271" data-name="Group 3271" transform="translate(0 23.94)">
+            <path id="Path_335" data-name="Path 335" d="M192.9,316.674s1.139,9.876,7.216,11.394S278.36,315.914,320.9,314.4s79.761-2.658,79.761-2.658" transform="translate(-192.901 -307.455)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            <path id="Path_336" data-name="Path 336" d="M223.836,322.214c28.213-6.88,86.249-16.506,183.9-13.752" transform="translate(-188.587 -307.979)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+            <path id="Path_337" data-name="Path 337" d="M203.543,326.271s6.474-1.575,16.34-4.265" transform="translate(-191.417 -306.023)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+          </g>
+        </g>
+        <path id="Path_338" data-name="Path 338" d="M208.8,326.743a64.242,64.242,0,0,1-.341,12.7" transform="translate(-74.522 -124.184)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5"/>
+        <g id="Group_3275" data-name="Group 3275" transform="translate(119.115 20.344)">
+          <g id="Group_3274" data-name="Group 3274">
+            <g id="Group_3273" data-name="Group 3273" transform="translate(6.946)">
+              <path id="Path_339" data-name="Path 339" d="M208.572,166.828s-5.435,6.37-5.864,12.079" transform="translate(-201.385 -166.828)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+              <path id="Path_340" data-name="Path 340" d="M202.306,181.472s-4.094,65.069,6.733,134.33" transform="translate(-201.547 -164.786)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+            </g>
+            <path id="Path_341" data-name="Path 341" d="M204.441,247.593s-8.835,3.073-8.945,7.059c-.293,10.723.828,33.6,3.163,35.826s9.6-3.656,9.6-3.656,10.28.887,11.364-1.42-3.136-34.687-3.775-37.521S204.441,247.593,204.441,247.593Z" transform="translate(-195.451 -155.712)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="Path_342" data-name="Path 342" d="M366.293,264.943a19.319,19.319,0,0,0,7.351,1.944c-2.826-10.62-6.029-22.449-9.335-34.25-2.983-.212-6.8-.213-6.762,1.177C357.6,236.093,363.4,263.3,366.293,264.943Z" transform="translate(-172.847 -157.665)" fill="#efc913" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <path id="Path_343" data-name="Path 343" d="M202.234,250.4s.379,20.51,1.9,28.486" transform="translate(-194.505 -155.174)" fill="none" stroke="#263238" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.75"/>
+        </g>
+      </g>
+      <g id="Group_3277" data-name="Group 3277" transform="translate(37.197 2.35)" opacity="0.14">
+        <path id="Path_344" data-name="Path 344" d="M295.706,254.937s50.848-8.193,110.084,2.243" transform="translate(-99.552 -136.974)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_345" data-name="Path 345" d="M431.549,282.754c3.495,1.043,6.937,2.151,10.291,3.329" transform="translate(-80.609 -132.668)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_346" data-name="Path 346" d="M351.44,269.171s40.311,2.446,78.919,12.1" transform="translate(-91.78 -134.562)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_347" data-name="Path 347" d="M243.764,352.09s46.535-8.353,100.229-1.79" transform="translate(-106.795 -123.6)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_348" data-name="Path 348" d="M240.1,347.288s23.863-2.983,31.62-3.579" transform="translate(-107.307 -124.168)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_349" data-name="Path 349" d="M380.341,152.625c3.434.5,6.781,1.116,9.934,1.887" transform="translate(-87.75 -150.814)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_350" data-name="Path 350" d="M337.232,151.729a272.67,272.67,0,0,1,42.155.285" transform="translate(-93.762 -151.036)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_351" data-name="Path 351" d="M175.888,275.3s34.046-16.126,83.322-20.606" transform="translate(-116.261 -136.581)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_352" data-name="Path 352" d="M226.211,247.71s20.606-5.376,51.963-7.168" transform="translate(-109.243 -138.555)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_353" data-name="Path 353" d="M175.4,346.737a35.181,35.181,0,0,0,18.8,15.952" transform="translate(-116.329 -123.746)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_354" data-name="Path 354" d="M174.4,351.237s5.128,7.976,11.964,11.395" transform="translate(-116.468 -123.118)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_355" data-name="Path 355" d="M321.9,326.237s3.418,15.952,17.092,22.789" transform="translate(-95.9 -126.605)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_356" data-name="Path 356" d="M323.4,338.737a26.35,26.35,0,0,0,10.825,9.116" transform="translate(-95.69 -124.862)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_357" data-name="Path 357" d="M125.558,365.7s3.418,5.7,15.383,5.7" transform="translate(-123.279 -121.101)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_358" data-name="Path 358" d="M123.558,368.7a27.5,27.5,0,0,0,15.383,6.267" transform="translate(-123.558 -120.683)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+    <g id="Floor" transform="translate(31.392 276.266)" opacity="0.74">
+      <g id="Group_3278" data-name="Group 3278" transform="translate(113.641 0.001)">
+        <path id="Path_359" data-name="Path 359" d="M269.728,356.461a482.763,482.763,0,0,0-89.782,13.419l.708,1.063s25.068-5.318,71.406,6.077,49.376,20.51,100.271,20.51S452.6,385.377,452.6,385.377s-2.3-1.274-6.182-3.422C400.789,362.63,338.164,352.579,269.728,356.461Z" transform="translate(-179.946 -355.637)" fill="url(#linear-gradient-3)"/>
+      </g>
+      <g id="Group_3279" data-name="Group 3279" transform="translate(0 0)" opacity="0.23">
+        <path id="Path_361" data-name="Path 361" d="M160.9,379.369s59.821-9.116,111.666,25.638" transform="translate(-68.961 -352.477)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_362" data-name="Path 362" d="M215.9,390.737s24.5,7.406,39.311,23.359" transform="translate(-61.292 -350.741)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_363" data-name="Path 363" d="M342.9,365.237s34.753,3.418,66.088,22.219" transform="translate(-43.582 -354.297)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_364" data-name="Path 364" d="M438.019,391.082a144.515,144.515,0,0,1,17.825,12.856" transform="translate(-30.318 -350.693)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_365" data-name="Path 365" d="M80.213,422.9c41.532-35.359,116.571-61.513,203.422-66.439,79.277-4.5,150.776,9.692,197.068,35.348" transform="translate(-80.213 -355.636)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <path id="Path_366" data-name="Path 366" d="M302.4,364.737s35.893,1.709,59.821,9.685" transform="translate(-49.229 -354.367)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
